@@ -1,5 +1,5 @@
 # Practica Realizada por :
-DAVID MORENO LÓPEZ , 
+DAVID MORENO LÓPEZ
 
 # Practica Tomcat y Maven: Aplicaciones Java #
 Primero para esta actividad he reutilizado la maquina virtual que creé en Nginx. El primer paso ha sido instalar tanto OpenJDK, como Tomcat (el cual ha habido que crear grupos y usuarios).
